@@ -11,9 +11,8 @@
         {% vite_hmr_client %}
     </head>
     <body class="h-min-full mx-auto my-10">
-         <div id="root"></div>
-         <script>var global = window; </script>
-
+        {% block inertia %}{% endblock %}
+                
          <script type="module">
               import RefreshRuntime from "http://localhost:5173/@react-refresh"
               RefreshRuntime.injectIntoGlobalHook(window)
